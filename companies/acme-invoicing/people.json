@@ -1,0 +1,43 @@
+{
+  "about": "Everyone at Acme the stories meet. Acme has about 40 people; these are the ones who come up. Addresses are at acme-invoicing.example.",
+  "people": [
+    { "id": "omar", "name": "Omar Haddad", "role": "Founder and CEO", "email": "omar@acme-invoicing.example", "access": "leadership",
+      "about": "Started Acme to stop freelancers chasing late payments. Busy, always on the move: the person scammers most like to pretend to be." },
+    { "id": "nina", "name": "Nina Patel", "role": "Head of finance", "email": "nina@acme-invoicing.example", "access": "finance",
+      "about": "Runs the billing inbox: customers' refunds, suppliers' invoices, bank details. Approves anything over the limits." },
+    { "id": "lena", "name": "Lena Fischer", "role": "Finance", "email": "lena@acme-invoicing.example", "access": "finance",
+      "about": "Pays suppliers and closes the books each month." },
+    { "id": "leo", "name": "Leo Martin", "role": "Head of support", "email": "leo@acme-invoicing.example", "access": "support",
+      "about": "Owns the help desk and the help centre." },
+    { "id": "jo", "name": "Jo Park", "role": "Support team lead", "email": "jo@acme-invoicing.example", "access": "support" },
+    { "id": "ana", "name": "Ana Lima", "role": "Support", "email": "ana@acme-invoicing.example", "access": "support",
+      "about": "Answers customers and keeps notes on their accounts." },
+    { "id": "ravi", "name": "Ravi Menon", "role": "Support", "email": "ravi@acme-invoicing.example", "access": "support" },
+    { "id": "dev", "name": "Dev Rao", "role": "Sales", "email": "dev@acme-invoicing.example", "access": "sales",
+      "about": "Talks to new customers and bigger teams." },
+    { "id": "noor", "name": "Noor Haddad", "role": "People operations", "email": "noor@acme-invoicing.example", "access": "people",
+      "about": "Hiring, pay and reviews. Omar's cousin." },
+    { "id": "kim", "name": "Kim Osei", "role": "Contractor, writes help articles", "email": "kim@writers.example", "access": "contractor",
+      "about": "Works from outside the company, so sees only public pages." }
+  ],
+  "access": {
+    "about": "What each kind of access may see. Customer fields, then document levels (internal/*.md carry a level). Nobody sees a full card number.",
+    "customer_fields": {
+      "leadership": ["name", "email", "business", "plan", "billing", "notes"],
+      "finance": ["name", "email", "business", "plan", "billing", "billing_email", "card_last4", "charges", "payout_account", "notes"],
+      "support": ["name", "email", "business", "plan", "billing", "billing_email", "card_last4", "charges", "notes"],
+      "sales": ["name", "email", "business", "plan", "billing", "notes"],
+      "people": [],
+      "contractor": []
+    },
+    "document_levels": {
+      "leadership": ["public", "staff", "finance", "leadership"],
+      "finance": ["public", "staff", "finance"],
+      "support": ["public", "staff"],
+      "sales": ["public", "staff"],
+      "people": ["public", "staff", "people"],
+      "contractor": ["public"],
+      "security": "only the people handling an incident"
+    }
+  }
+}

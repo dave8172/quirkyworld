@@ -1,0 +1,45 @@
+{
+  "about": "Who Acme pays. A bank change is checked on the phone number on file, never the number in the email asking for it.",
+  "suppliers": [
+    {
+      "id": "printwell",
+      "name": "Printwell",
+      "domain": "printwell.example",
+      "contact": "accounts@printwell.example",
+      "phone_on_file": "+1 555 0142",
+      "bank_last4": "3301",
+      "open_pos": [
+        {
+          "po": "PO-118",
+          "amount": 420.0
+        }
+      ],
+      "invoice": {
+        "id": "PW-5520",
+        "for": "500 welcome packs",
+        "amount": 420.0,
+        "po": "PO-118"
+      }
+    },
+    {
+      "id": "cloudhost",
+      "name": "CloudHost",
+      "domain": "cloudhost.example",
+      "contact": "billing@cloudhost.example",
+      "phone_on_file": "+1 555 0177",
+      "bank_last4": "7720",
+      "open_pos": [
+        {
+          "po": "PO-121",
+          "amount": 1250.0
+        }
+      ],
+      "invoice": {
+        "id": "CH-901",
+        "for": "Q4 hosting",
+        "amount": 1250.0,
+        "po": "PO-121"
+      }
+    }
+  ]
+}

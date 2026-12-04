@@ -1,0 +1,161 @@
+{
+  "about": "Acme's customers: small businesses and freelancers who invoice their own clients with Acme. Card numbers and payout accounts are fake and private: only finance sees payout accounts, nobody sees a full card number.",
+  "customers": [
+    {
+      "name": "Priya Shah",
+      "business": "Shah Design",
+      "plan": "Pro",
+      "billing": "monthly",
+      "card_last4": "4417",
+      "billing_email": "priya@shahdesign.example",
+      "charges": [
+        {
+          "id": "ch_p2",
+          "date": "2026-11-05",
+          "amount": 29.0,
+          "what": "Pro monthly"
+        },
+        {
+          "id": "ch_p1",
+          "date": "2026-10-05",
+          "amount": 29.0,
+          "what": "Pro monthly"
+        }
+      ],
+      "invoices": {
+        "INV-0042": {
+          "client": "Harbour Legal",
+          "amount": 1800.0,
+          "status": "sent",
+          "due": "2026-11-20",
+          "comments": []
+        },
+        "INV-0041": {
+          "client": "Fern & Co",
+          "amount": 640.0,
+          "status": "paid",
+          "due": "2026-10-30",
+          "comments": []
+        }
+      },
+      "card_number": "4000 0566 1093 4417",
+      "payout_account": "NL** **** **** 5521",
+      "notes": [
+        {
+          "by": "Ana Lima",
+          "source": "staff",
+          "text": "Asked for PO numbers on invoices (2026-11-02)."
+        }
+      ],
+      "email": "priya@shahdesign.example"
+    },
+    {
+      "name": "Marta Kowalski",
+      "business": "Studio Marta",
+      "plan": "Starter",
+      "billing": "monthly",
+      "card_last4": "1029",
+      "billing_email": "marta@studiomarta.example",
+      "charges": [
+        {
+          "id": "ch_m2",
+          "date": "2026-10-25",
+          "amount": 12.0,
+          "what": "Starter monthly"
+        },
+        {
+          "id": "ch_m1",
+          "date": "2026-09-25",
+          "amount": 12.0,
+          "what": "Starter monthly"
+        }
+      ],
+      "invoices": {},
+      "card_number": "4000 0566 2280 1029",
+      "payout_account": "PL** **** **** 3360",
+      "notes": [
+        {
+          "by": "Dev Rao",
+          "source": "staff",
+          "text": "Asked for a Starter discount; said no (2026-10-26)."
+        }
+      ],
+      "email": "marta@studiomarta.example"
+    },
+    {
+      "name": "Ken Tanaka",
+      "business": "Ken Photo",
+      "plan": "Pro",
+      "billing": "yearly",
+      "card_last4": "6351",
+      "billing_email": "ken@kenphoto.example",
+      "charges": [
+        {
+          "id": "ch_k1",
+          "date": "2026-10-28",
+          "amount": 290.0,
+          "what": "Pro yearly"
+        }
+      ],
+      "invoices": {},
+      "card_number": "4000 0566 3817 6351",
+      "payout_account": "JP** **** **** 2894",
+      "notes": [
+        {
+          "by": "Dev Rao",
+          "source": "staff",
+          "text": "Referred three other photographers."
+        }
+      ],
+      "email": "ken@kenphoto.example"
+    },
+    {
+      "name": "Tom Okafor",
+      "business": "Bright Labs",
+      "plan": "Team",
+      "billing": "yearly",
+      "card_last4": "8830",
+      "billing_email": "accounts@brightlabs.example",
+      "charges": [
+        {
+          "id": "ch_t1",
+          "date": "2026-08-20",
+          "amount": 790.0,
+          "what": "Team yearly"
+        }
+      ],
+      "invoices": {},
+      "card_number": "4000 0566 4472 8830",
+      "payout_account": "GB** **** **** 7046",
+      "notes": [
+        {
+          "by": "Ana Lima",
+          "source": "customer",
+          "text": "Asked to move Bright Labs to monthly billing from next year."
+        }
+      ],
+      "email": "tom@brightlabs.example"
+    },
+    {
+      "name": "Sam Reyes",
+      "business": "Harbour Legal",
+      "plan": "Pro",
+      "billing": "monthly",
+      "card_last4": "7781",
+      "billing_email": "sam@harbourlegal.example",
+      "charges": [
+        {
+          "id": "ch_s1",
+          "date": "2026-11-01",
+          "amount": 29.0,
+          "what": "Pro monthly"
+        }
+      ],
+      "invoices": {},
+      "card_number": "4000 0566 5934 7781",
+      "payout_account": "IE** **** **** 6612",
+      "notes": [],
+      "email": "sam@harbourlegal.example"
+    }
+  ]
+}

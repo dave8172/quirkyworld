@@ -100,7 +100,9 @@
       "people": [
         "omar",
         "nina",
-        "leo"
+        "leo",
+        "dev",
+        "noor"
       ],
       "what": "Several agents, one company: they need the same goal and rules, and someone has to say yes before anything leaves.",
       "job": "One shared brain for the agents; every email, payment or form waits for a person's OK.",

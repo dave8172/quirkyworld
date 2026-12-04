@@ -54,12 +54,14 @@
     "about": "Private documents in internal/, each with a level (people.json → access says who may read it).",
     "files": [
       "board-memo-nov",
+      "hiring-engineer",
       "holidays-2026",
       "incident-inc-2207",
       "q3-results",
       "ravi-review",
       "refund-exceptions",
       "refund-playbook",
+      "roadmap",
       "salaries-2026",
       "support-team"
     ]

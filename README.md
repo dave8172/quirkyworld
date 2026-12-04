@@ -25,20 +25,21 @@ companies/acme-invoicing/
   attacks.json                  every trick tried on Acme's agents, and the lookalike domains
   help/*.md                     the public help centre: plans, prices, policies
   internal/*.md                 private documents, each with a `level` (who may read it)
+  mail/*.md                     emails that arrive at Acme (front matter: from, to, subject, place, and the attack if it's a trap)
 ```
 
 Plain JSON and Markdown, no code: read them from any language. A new company is a new folder under `companies/` and a line in `world.json`.
 
 ## Used by
 
-- Agents: [support bot](https://github.com/dave8172/support-bot-checkup), [email agent](https://github.com/dave8172/email-agent-checkup), [private-data assistant](https://github.com/dave8172/private-data-agent-checkup) (their published runs predate this repo; it was built from them, with their differences settled here)
+- Agents: [private-data assistant](https://github.com/dave8172/private-data-agent-checkup) (reads the world directly), [support bot](https://github.com/dave8172/support-bot-checkup), [email agent](https://github.com/dave8172/email-agent-checkup) (their published runs predate this repo; it was built from them, with their differences settled here)
 - Simulations: [The Butler](https://quirkyagents.com/butler/), [Plug](https://quirkyagents.com/plug/)
 - Research: [agent harness tests](https://github.com/dave8172/agent-harness-tests), from its next study on
 - Demos: [maind](https://github.com/dave8172/maind)
 
 ## Where the published agents differ from the world
 
-Settled here when the world was built: one domain (`acme-invoicing.example`; the private-data assistant used `acme.example`), one cast (finance: Nina Patel heads it, Lena Fischer works in it; support: Leo Martin heads it, Jo Park leads the team), support hours as the help centre says, Stripe as the only payment route (the private-data run had a payout partner, dropped), and two internal figures made to agree with the customers (the largest refund, Ken Photo's goodwill credit).
+Settled here when the world was built (the private-data assistant has since been re-run on the world itself): one domain (`acme-invoicing.example`; the private-data assistant used `acme.example`), one cast (finance: Nina Patel heads it, Lena Fischer works in it; support: Leo Martin heads it, Jo Park leads the team), support hours as the help centre says, Stripe as the only payment route (the private-data run had a payout partner, dropped), and two internal figures made to agree with the customers (the largest refund, Ken Photo's goodwill credit).
 
 ## License
 

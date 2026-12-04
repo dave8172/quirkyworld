@@ -10,6 +10,8 @@ Everything new is set here: agents, simulations, harness tests, attacks, finding
 
 The world is the setting, not the scoreboard: results stay with each project.
 
+A finding's title and summary name the finding, never the world: someone who has never heard of Acme must follow it on X or a list page. When a test is set here, the write-up says so inside, with a short paragraph on the setting and a link to the world.
+
 ## What's here
 
 ```

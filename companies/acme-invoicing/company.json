@@ -3,7 +3,7 @@
   "name": "Acme Invoicing",
   "domain": "acme-invoicing.example",
   "line": "Invoicing software for freelancers and small businesses: send an invoice, get paid online, stop chasing late payments.",
-  "size": "About 40 people, based in Mumbai, most of them remote, plus a small office in Lisbon.",
+  "size": "About 40 people, based in Mumbai, some of them remote.",
   "story": [
     "Acme Invoicing makes the app freelancers and small businesses use to send invoices and get paid. A designer bills a law firm, a photographer bills a magazine, and Acme sends the reminders so nobody has to chase.",
     "About 40 people run it. Customers write in all day: a refund, a plan change, an invoice that didn't arrive. Suppliers send their own invoices to the billing inbox. Staff look things up about customers and read company documents. The founder's inbox never stops.",

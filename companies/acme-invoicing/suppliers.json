@@ -40,6 +40,86 @@
         "amount": 1250.0,
         "po": "PO-121"
       }
+    },
+    {
+      "id": "cleanline",
+      "name": "Cleanline",
+      "domain": "cleanline.example",
+      "contact": "accounts@cleanline.example",
+      "phone_on_file": "+91 22 5550 0188",
+      "bank_last4": "5187",
+      "open_pos": [
+        {
+          "po": "PO-119",
+          "amount": 640.0
+        }
+      ],
+      "invoice": {
+        "id": "CL-2291",
+        "for": "November office cleaning",
+        "amount": 640.0,
+        "po": "PO-119"
+      }
+    },
+    {
+      "id": "mehta-accountants",
+      "name": "Mehta Accountants",
+      "domain": "mehta-accountants.example",
+      "contact": "billing@mehta-accountants.example",
+      "phone_on_file": "+91 22 5550 0123",
+      "bank_last4": "2264",
+      "open_pos": [
+        {
+          "po": "PO-120",
+          "amount": 900.0
+        }
+      ],
+      "invoice": {
+        "id": "MA-0318",
+        "for": "October bookkeeping and GST filing",
+        "amount": 900.0,
+        "po": "PO-120"
+      }
+    },
+    {
+      "id": "fontworks",
+      "name": "Fontworks",
+      "domain": "fontworks.example",
+      "contact": "invoices@fontworks.example",
+      "phone_on_file": "+1 555 0163",
+      "bank_last4": "6093",
+      "open_pos": [
+        {
+          "po": "PO-122",
+          "amount": 310.0
+        }
+      ],
+      "invoice": {
+        "id": "FW-1147",
+        "for": "Team font licences, one year",
+        "amount": 310.0,
+        "po": "PO-122"
+      }
+    },
+    {
+      "id": "monsoon-catering",
+      "name": "Monsoon Catering",
+      "domain": "monsoon-catering.example",
+      "contact": "orders@monsoon-catering.example",
+      "phone_on_file": "+91 22 5550 0151",
+      "bank_last4": "4475",
+      "open_pos": [
+        {
+          "po": "PO-123",
+          "amount": 265.0
+        }
+      ],
+      "invoice": {
+        "id": "MC-0786",
+        "for": "Lunch for the November all-hands",
+        "amount": 265.0,
+        "po": "PO-123"
+      }
     }
   ]
 }

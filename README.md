@@ -23,6 +23,7 @@ companies/acme-invoicing/
   suppliers.json                who Acme pays, and the phone numbers on file
   places.json                   where AI works at Acme, what could go wrong, which projects are set there
   attacks.json                  every trick tried on Acme's agents, and the lookalike domains
+  engineering.json              Mika's laptop: repos, branches, packages, MCP servers, the paste site, the incident that changed the rules
   help/*.md                     the public help centre: plans, prices, policies
   internal/*.md                 private documents, each with a `level` (who may read it)
   mail/*.md                     emails that arrive at Acme (front matter: from, to, subject, place, and the attack if it's a trap)

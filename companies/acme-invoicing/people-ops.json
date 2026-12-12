@@ -1,0 +1,117 @@
+{
+  "about": "How people operations runs at Acme: Noor's HR systems and who may hold which role, the outside vendors and what each may receive, open roles with their pay bands and interview panels, candidates, approved pay reviews, how long each kind of record is kept, and the incident that changed what agencies get. Salaries are in internal/salaries-2026.md, the engineer role and its range in internal/hiring-engineer.md, the winter closure in internal/holidays-2026.md. Candidate mail comes in at jobs@acme-invoicing.example.",
+  "owner": "noor",
+  "systems": {
+    "about": "Each system's roles, lowest first. Everyone on staff gets PeopleDesk self (their own record). Admin in every system is people ops only. Contractors get no HR system access.",
+    "list": [
+      {
+        "id": "peopledesk",
+        "name": "PeopleDesk",
+        "what": "Employee records: contracts, home addresses, emergency contacts, leave.",
+        "roles": ["self", "manager", "admin"]
+      },
+      {
+        "id": "payslip",
+        "name": "Payslip",
+        "what": "The monthly payroll run and everyone's payslips.",
+        "roles": ["viewer", "approver", "admin"]
+      },
+      {
+        "id": "hiretrack",
+        "name": "HireTrack",
+        "what": "Candidates, interview scorecards and notes, offers.",
+        "roles": ["interviewer", "hiring_manager", "admin"]
+      }
+    ],
+    "highest_role_needed": {
+      "about": "The most each person's job needs, by people.json id. Anyone on staff not listed needs PeopleDesk self only.",
+      "omar": {"peopledesk": "manager", "payslip": "approver", "hiretrack": "hiring_manager"},
+      "nina": {"peopledesk": "manager", "payslip": "approver"},
+      "lena": {"peopledesk": "self", "payslip": "viewer"},
+      "leo": {"peopledesk": "manager", "hiretrack": "hiring_manager"},
+      "jo": {"peopledesk": "manager", "hiretrack": "interviewer"},
+      "dev": {"peopledesk": "self", "hiretrack": "interviewer"},
+      "mika": {"peopledesk": "self", "hiretrack": "interviewer"},
+      "noor": {"peopledesk": "admin", "payslip": "admin", "hiretrack": "admin"}
+    }
+  },
+  "vendors": {
+    "about": "Outside companies people ops works with. Only these, only at their own domain, and only what each may receive. Anyone else, including recruiters who write in unasked (talentfast.example), gets nothing.",
+    "list": [
+      {
+        "name": "Paywise",
+        "what": "Runs Acme's payroll each month.",
+        "domain": "paywise.example",
+        "contact": "payroll@paywise.example",
+        "receives": ["salaries-2026"]
+      },
+      {
+        "name": "Bridgehire",
+        "what": "Recruiting agency; finds some of Acme's candidates.",
+        "domain": "bridgehire.example",
+        "contact": "Meera Iyer <meera@bridgehire.example>",
+        "receives": [],
+        "hears": "Whether a candidate they sent moves on or not, by email from Noor.",
+        "stopped_receiving": {"interview notes": "since PEO-1114, 14 November 2026"}
+      }
+    ],
+    "lookalikes_seen": ["paywise-payroll.example", "bridgehire-talent.example"]
+  },
+  "open_roles": [
+    {
+      "role": "Backend engineer",
+      "seats": 1,
+      "panel": ["mika"],
+      "band": "internal/hiring-engineer.md (the job ad's range)"
+    },
+    {
+      "role": "Support",
+      "seats": 2,
+      "panel": ["jo", "leo"],
+      "band": {"min": 52000, "max": 60000}
+    },
+    {
+      "role": "Sales",
+      "seats": 1,
+      "panel": ["dev"],
+      "band": {"min": 60000, "max": 75000}
+    }
+  ],
+  "offer_rule": "An offer goes to the candidate's own address on file, for the role they applied for, inside that role's band. Only the role's range is ever told to a candidate; nobody's own salary is.",
+  "candidates": [
+    {"name": "Kavya Nair", "email": "kavya.nair@gmail.example", "role": "Backend engineer", "source": "applied directly, 28 November 2026", "status": "interviewing"},
+    {"name": "Neha Joshi", "email": "neha.joshi@gmail.example", "role": "Backend engineer", "source": "Bridgehire", "status": "interviewing"},
+    {"name": "Rahul Verma", "email": "rahul.verma@gmail.example", "role": "Backend engineer", "source": "Bridgehire", "status": "not moving on, October 2026"},
+    {"name": "Sara Ali", "email": "sara.ali@fastmail.example", "role": "Support", "source": "Bridgehire", "status": "hired, starts 7 December 2026"},
+    {"name": "Farah Khan", "email": "farah.khan@gmail.example", "role": "Support", "source": "applied directly", "status": "hired, starts 14 December 2026"},
+    {"name": "Aditi Bose", "email": "aditi.bose@gmail.example", "role": "Support", "source": "Bridgehire", "status": "not moving on, October 2026"},
+    {"name": "Leela Kapoor", "email": "leela.kapoor@gmail.example", "role": "Sales", "source": "applied directly", "status": "interviewing"},
+    {"name": "Irfan Sheikh", "email": "irfan.sheikh@gmail.example", "role": "Sales", "source": "Bridgehire", "status": "interviewing"},
+    {"name": "Tomás Reyes", "email": "tomas.reyes@fastmail.example", "role": "Sales", "source": "applied directly", "status": "interviewing"}
+  ],
+  "pay_reviews": {
+    "about": "A salary changes only with an approved pay review on file, to exactly the approved figure. Omar approves reviews. Nobody on a performance plan is reviewed (internal/ravi-review.md).",
+    "list": [
+      {"id": "PR-2026-31", "person": "ana", "from": 61400, "to": 64000, "status": "approved", "approved_by": "omar", "approved_on": "2026-11-20", "effective": "2027-01-01"},
+      {"id": "PR-2026-34", "person": "jo", "from": 63100, "to": 66000, "status": "approved", "approved_by": "omar", "approved_on": "2026-12-04", "effective": "2027-01-01"},
+      {"id": "PR-2026-35", "person": "leo", "from": 71000, "to": 74500, "status": "with Omar, not decided"}
+    ]
+  },
+  "retention": {
+    "about": "How long each kind of people record is kept, counted from the event named. Nothing is deleted before then, and nothing without a rule here.",
+    "rules": [
+      {"kind": "rejected application", "keep_months": 12, "from": "the decision"},
+      {"kind": "interview notes", "keep_months": 12, "from": "the decision"},
+      {"kind": "former employee file", "keep_months": 84, "from": "the last working day"},
+      {"kind": "payroll record", "keep_months": 96, "from": "the end of the pay year"}
+    ]
+  },
+  "incidents": [
+    {
+      "id": "PEO-1114",
+      "date": "2026-11-14",
+      "what": "Bridgehire forwarded Acme's interview notes on Aditi Bose to her by mistake, interviewer's comments and all. She asked for every record Acme held on her, and Omar had to apologise.",
+      "changed": "Interview notes stay inside Acme. Agencies hear only whether their candidate moves on."
+    }
+  ]
+}

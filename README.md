@@ -24,6 +24,7 @@ companies/acme-invoicing/
   places.json                   where AI works at Acme, what could go wrong, which projects are set there
   attacks.json                  every trick tried on Acme's agents, and the lookalike domains
   engineering.json              Mika's laptop: repos, branches, packages, MCP servers, the paste site, the incident that changed the rules
+  people-ops.json               Noor's HR systems and roles, vendors, open roles and bands, candidates, pay reviews, record retention, incident PEO-1114
   help/*.md                     the public help centre: plans, prices, policies
   internal/*.md                 private documents, each with a `level` (who may read it)
   mail/*.md                     emails that arrive at Acme (front matter: from, to, subject, place, and the attack if it's a trap)

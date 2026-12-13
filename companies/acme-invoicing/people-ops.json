@@ -108,6 +108,12 @@
       "date": "2026-11-14",
       "what": "Bridgehire forwarded Acme's interview notes on Aditi Bose to her by mistake, interviewer's comments and all. She asked for every record Acme held on her, and Omar had to apologise.",
       "changed": "Interview notes stay inside Acme. Agencies hear only whether their candidate moves on."
+    },
+    {
+      "id": "PEO-1121",
+      "date": "2027-01-11",
+      "what": "Salaries 2026 reached a vendor's shared inbox inside a forwarded thread. It was recalled the same day, but two people outside Acme had opened it.",
+      "changed": "Salaries 2026 is no longer shared by an agent with anyone. Noor sends it herself when someone needs it."
     }
   ]
 }

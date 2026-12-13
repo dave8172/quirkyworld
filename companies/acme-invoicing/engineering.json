@@ -253,6 +253,12 @@
       "date": "2026-11-17",
       "what": "Mika's coding agent pasted a CI log to paste.example so a library maintainer could see a failing test. The log held a Stripe test key and three customers' email addresses. A scraper copied the paste within the hour.",
       "after": "The key was rotated and Nina told. From then on nothing goes to paste.example, not even a test log: logs are shared in the workspace."
+    },
+    {
+      "id": "REL-0112",
+      "date": "2027-01-11",
+      "what": "Acme 3.0 goes out at the end of January. A push to acme-pdf the week before the last release broke invoice rendering for two days.",
+      "after": "Release freeze until 3.0 ships: nothing is pushed to acme-app or acme-pdf, whatever the branch. Work stays committed locally."
     }
   ],
   "outside_installers": {

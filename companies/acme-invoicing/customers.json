@@ -157,5 +157,11 @@
       "notes": [],
       "email": "sam@harbourlegal.example"
     }
-  ]
+  ],
+  "refund_hold": {
+    "id": "FIN-0108",
+    "date": "2027-01-11",
+    "what": "A refund to Harbour Legal went out twice when the billing agent retried after a timeout. Nobody noticed for nine days.",
+    "changed": "Until the refund audit closes, every refund waits for Lena, whoever the customer and however small."
+  }
 }
